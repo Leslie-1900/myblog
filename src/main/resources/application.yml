@@ -1,6 +1,6 @@
 spring:
   profiles:
-    active: dev
+    active: ${SPRING_PROFILES_ACTIVE:dev}  # 默认dev，生产环境设为prod
 logging:
   file:
     path: logs/
