@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{base :: html(title = '用户详情')}">
+<body>
+    <section th:fragment="content">
+        <h1 class="mb-4">用户详情</h1>
+        <div class="card">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4 text-center">
+                        <img th:if="${user.photo}" th:src="${user.photo}" alt="头像" width="150" height="150" class="rounded-circle mb-3">
+                        <h4 th:text="${user.userName}"></h4>
+                    </div>
+                    <div class="col-md-8">
+                        <h5>基本信息</h5>
+                        <table class="table table-borderless">
+                            <tr>
+                                <th width="100">ID:</th>
+                                <td th:text="${user.id}"></td>
+                            </tr>
+                            <tr>
+                                <th>用户名:</th>
+                                <td th:text="${user.userName}"></td>
+                            </tr>
+                            <tr>
+                                <th>GitHub:</th>
+                                <td>
+                                    <a th:if="${user.githubUrl}" th:href="${user.githubUrl}" target="_blank" th:text="${user.githubUrl}"></a>
+                                    <span th:unless="${user.githubUrl}">无</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>创建时间:</th>
+                                <td th:text="${#dates.format(user.createTime, 'yyyy-MM-dd HH:mm')}"></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-3">
+            <a th:href="@{/user/edit/{id}(id=${user.id})}" class="btn btn-primary me-2">编辑</a>
+            <a href="/user" class="btn btn-secondary">返回列表</a>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,584 @@
+2025-12-14T14:05:36.108+08:00  INFO 10404 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 10404 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T14:05:36.108+08:00  INFO 10404 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T14:05:37.024+08:00  INFO 10404 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T14:05:37.045+08:00  INFO 10404 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T14:05:37.046+08:00  INFO 10404 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T14:05:37.104+08:00  INFO 10404 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T14:05:37.104+08:00  INFO 10404 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 946 ms
+2025-12-14T14:05:37.669+08:00  INFO 10404 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T14:05:37.669+08:00  INFO 10404 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 2.056 seconds (process running for 2.305)
+2025-12-14T14:06:03.185+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T14:06:03.186+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T14:06:03.186+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-14T14:06:03.444+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:03.444+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:03.525+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:03.526+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:10.853+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:10.854+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:10.953+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:10.953+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:21.159+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-8] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T14:06:21.599+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-8] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@16426f9b
+2025-12-14T14:06:21.602+08:00  INFO 10404 --- [blog1] [http-nio-8080-exec-8] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T14:06:21.673+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:21.673+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:21.732+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:21.732+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:24.978+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-1] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:24.978+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-1] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:25.016+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:25.017+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:32.249+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:06:32.249+08:00  WARN 10404 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:15.278+08:00  INFO 4372 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 4372 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T14:10:15.280+08:00  INFO 4372 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T14:10:15.943+08:00  INFO 4372 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T14:10:15.958+08:00  INFO 4372 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T14:10:15.959+08:00  INFO 4372 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T14:10:15.991+08:00  INFO 4372 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T14:10:15.998+08:00  INFO 4372 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 693 ms
+2025-12-14T14:10:16.386+08:00  INFO 4372 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T14:10:16.386+08:00  INFO 4372 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.446 seconds (process running for 1.637)
+2025-12-14T14:10:31.088+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T14:10:31.089+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T14:10:31.089+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-14T14:10:31.152+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T14:10:31.358+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5a9aaf68
+2025-12-14T14:10:31.358+08:00  INFO 4372 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T14:10:31.578+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-1] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:31.578+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-1] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:31.634+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:31.634+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:41.994+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:41.994+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:43.660+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:43.660+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:47.084+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:47.088+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:51.343+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:10:51.344+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:00.217+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:00.217+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:24.316+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:24.316+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:25.360+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-10] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:25.363+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-10] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:28.208+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:28.208+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:56.117+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:11:56.117+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:12:01.075+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 43, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:12:01.075+08:00  WARN 4372 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 43, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:21:51.268+08:00  INFO 4372 --- [blog1] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T14:21:51.521+08:00  INFO 4372 --- [blog1] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T14:21:51.524+08:00  INFO 4372 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T14:21:51.549+08:00  INFO 4372 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T14:21:55.097+08:00  INFO 21172 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 21172 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T14:21:55.103+08:00  INFO 21172 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T14:21:55.714+08:00  INFO 21172 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T14:21:55.728+08:00  INFO 21172 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T14:21:55.728+08:00  INFO 21172 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T14:21:55.763+08:00  INFO 21172 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T14:21:55.763+08:00  INFO 21172 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 635 ms
+2025-12-14T14:21:56.141+08:00  INFO 21172 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T14:21:56.156+08:00  INFO 21172 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.385 seconds (process running for 1.572)
+2025-12-14T14:28:19.659+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T14:28:19.662+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T14:28:19.663+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-14T14:28:19.920+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:19.923+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:30.388+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T14:28:30.580+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-5] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@443c984c
+2025-12-14T14:28:30.581+08:00  INFO 21172 --- [blog1] [http-nio-8080-exec-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T14:28:30.635+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:30.635+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:35.022+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:35.022+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:39.355+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-1] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:39.356+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-1] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-1][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:40.495+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:28:40.496+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:29:12.931+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:29:12.931+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:40.218+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:40.219+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:40.248+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:40.249+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:43.635+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:43.636+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:43.666+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-10] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:43.667+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-10] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:45.537+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:45.537+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:45.574+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T14:38:45.574+08:00  WARN 21172 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:37:23.407+08:00  INFO 17564 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 17564 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:37:23.410+08:00  INFO 17564 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:37:24.361+08:00  INFO 17564 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:37:24.375+08:00  INFO 17564 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:37:24.382+08:00  INFO 17564 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:37:24.442+08:00  INFO 17564 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:37:24.443+08:00  INFO 17564 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 986 ms
+2025-12-14T16:37:25.036+08:00  INFO 17564 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:37:25.052+08:00  INFO 17564 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 2.144 seconds (process running for 2.398)
+2025-12-14T16:38:17.042+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T16:38:17.044+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T16:38:17.046+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-14T16:38:17.318+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:17.318+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:17.440+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:17.440+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:29.438+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:29.439+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:38.603+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:38:38.604+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:28.835+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:39:29.285+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-9] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d2c0272
+2025-12-14T16:39:29.287+08:00  INFO 17564 --- [blog1] [http-nio-8080-exec-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:39:29.361+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:29.361+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:29.452+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:29.452+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:30.786+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:30.787+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:30.822+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:39:30.823+08:00  WARN 17564 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:29.080+08:00  INFO 17564 --- [blog1] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T16:41:29.340+08:00  INFO 17564 --- [blog1] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T16:41:29.342+08:00  INFO 17564 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T16:41:29.349+08:00  INFO 17564 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T16:41:33.017+08:00  INFO 9536 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 9536 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:41:33.019+08:00  INFO 9536 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:41:33.702+08:00  INFO 9536 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:41:33.711+08:00  INFO 9536 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:41:33.712+08:00  INFO 9536 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:41:33.751+08:00  INFO 9536 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:41:33.752+08:00  INFO 9536 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 706 ms
+2025-12-14T16:41:34.144+08:00  INFO 9536 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:41:34.150+08:00  INFO 9536 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.469 seconds (process running for 1.656)
+2025-12-14T16:41:54.405+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T16:41:54.405+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T16:41:54.406+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-14T16:41:54.644+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:54.646+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:54.689+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:54.690+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:58.742+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-6] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:41:58.929+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-6] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@47ce8e8b
+2025-12-14T16:41:58.931+08:00  INFO 9536 --- [blog1] [http-nio-8080-exec-6] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:41:58.983+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:58.984+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:59.039+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:41:59.040+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:01.181+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:01.182+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:01.222+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:01.223+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:04.996+08:00 ERROR 9536 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.NullPointerException: Cannot invoke "com.example.blog1.model.User.getRole()" because "currentUser" is null] with root cause
+
+java.lang.NullPointerException: Cannot invoke "com.example.blog1.model.User.getRole()" because "currentUser" is null
+	at com.example.blog1.controller.BlogController.blogDelete(BlogController.java:99) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:936) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:596) ~[tomcat-embed-core-10.1.49.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.14.jar:6.2.14]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.49.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:91) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.14.jar:6.2.14]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.49.jar:10.1.49]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2025-12-14T16:42:05.009+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:05.009+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:05.044+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:42:05.045+08:00  WARN 9536 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:43:28.291+08:00  INFO 23044 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 23044 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:43:28.291+08:00  INFO 23044 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:43:28.958+08:00  INFO 23044 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:43:28.971+08:00  INFO 23044 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:43:28.972+08:00  INFO 23044 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:43:29.007+08:00  INFO 23044 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:43:29.007+08:00  INFO 23044 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 684 ms
+2025-12-14T16:43:29.425+08:00  INFO 23044 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:43:29.425+08:00  INFO 23044 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.477 seconds (process running for 1.674)
+2025-12-14T16:43:29.446+08:00  INFO 23044 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:43:29.625+08:00  INFO 23044 --- [blog1] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e37fb82
+2025-12-14T16:43:29.626+08:00  INFO 23044 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:43:29.786+08:00  INFO 23044 --- [blog1] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-14T16:43:29.799+08:00 ERROR 23044 --- [blog1] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.dao.DataIntegrityViolationException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+### The error may exist in file [C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes\mapper\UserMapper.xml]
+### The error may involve com.example.blog1.mapper.UserMapper.insert-Inline
+### The error occurred while setting parameters
+### SQL: insert into user (user_name, password, photo, github_url, role, delete_flag, create_time)         values (?, ?, ?, ?, ?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+; Column 'photo' cannot be null
+	at org.springframework.jdbc.support.SQLExceptionSubclassTranslator.doTranslate(SQLExceptionSubclassTranslator.java:106) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:116) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at jdk.proxy2/jdk.proxy2.$Proxy62.insert(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy2/jdk.proxy2.$Proxy64.insert(Unknown Source) ~[na:na]
+	at com.example.blog1.service.UserService.insert(UserService.java:28) ~[classes/:na]
+	at com.example.blog1.init.DataInitializer.run(DataInitializer.java:34) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.12.jar:3.4.12]
+	at com.example.blog1.Blog1Application.main(Blog1Application.java:10) ~[classes/:na]
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy3/jdk.proxy3.$Proxy72.execute(Unknown Source) ~[na:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184) ~[mybatis-3.5.19.jar:3.5.19]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	... 28 common frames omitted
+
+2025-12-14T16:43:29.806+08:00  INFO 23044 --- [blog1] [main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T16:43:30.068+08:00  INFO 23044 --- [blog1] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T16:43:30.084+08:00  INFO 23044 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T16:43:30.091+08:00  INFO 23044 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T16:43:42.534+08:00  INFO 7808 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 7808 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:43:42.534+08:00  INFO 7808 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:43:43.256+08:00  INFO 7808 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:43:43.268+08:00  INFO 7808 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:43:43.268+08:00  INFO 7808 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:43:43.306+08:00  INFO 7808 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:43:43.306+08:00  INFO 7808 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 740 ms
+2025-12-14T16:43:43.736+08:00  INFO 7808 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:43:43.743+08:00  INFO 7808 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.528 seconds (process running for 1.731)
+2025-12-14T16:43:43.760+08:00  INFO 7808 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:43:43.944+08:00  INFO 7808 --- [blog1] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e37fb82
+2025-12-14T16:43:43.951+08:00  INFO 7808 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:43:44.078+08:00  INFO 7808 --- [blog1] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-14T16:43:44.083+08:00 ERROR 7808 --- [blog1] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.dao.DataIntegrityViolationException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+### The error may exist in file [C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes\mapper\UserMapper.xml]
+### The error may involve com.example.blog1.mapper.UserMapper.insert-Inline
+### The error occurred while setting parameters
+### SQL: insert into user (user_name, password, photo, github_url, role, delete_flag, create_time)         values (?, ?, ?, ?, ?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+; Column 'photo' cannot be null
+	at org.springframework.jdbc.support.SQLExceptionSubclassTranslator.doTranslate(SQLExceptionSubclassTranslator.java:106) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:116) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at jdk.proxy2/jdk.proxy2.$Proxy62.insert(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy2/jdk.proxy2.$Proxy64.insert(Unknown Source) ~[na:na]
+	at com.example.blog1.service.UserService.insert(UserService.java:28) ~[classes/:na]
+	at com.example.blog1.init.DataInitializer.run(DataInitializer.java:34) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.12.jar:3.4.12]
+	at com.example.blog1.Blog1Application.main(Blog1Application.java:10) ~[classes/:na]
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy3/jdk.proxy3.$Proxy72.execute(Unknown Source) ~[na:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184) ~[mybatis-3.5.19.jar:3.5.19]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	... 28 common frames omitted
+
+2025-12-14T16:43:44.093+08:00  INFO 7808 --- [blog1] [main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T16:43:44.544+08:00  INFO 7808 --- [blog1] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T16:43:44.546+08:00  INFO 7808 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T16:43:44.548+08:00  INFO 7808 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T16:44:14.324+08:00  INFO 9880 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 9880 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:44:14.325+08:00  INFO 9880 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:44:15.071+08:00  INFO 9880 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:44:15.078+08:00  INFO 9880 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:44:15.078+08:00  INFO 9880 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:44:15.116+08:00  INFO 9880 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:44:15.116+08:00  INFO 9880 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 764 ms
+2025-12-14T16:44:15.555+08:00  INFO 9880 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:44:15.560+08:00  INFO 9880 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.608 seconds (process running for 1.815)
+2025-12-14T16:44:15.574+08:00  INFO 9880 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:44:15.757+08:00  INFO 9880 --- [blog1] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@426710f0
+2025-12-14T16:44:15.757+08:00  INFO 9880 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:44:15.883+08:00  INFO 9880 --- [blog1] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-14T16:44:15.894+08:00 ERROR 9880 --- [blog1] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.dao.DataIntegrityViolationException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+### The error may exist in file [C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes\mapper\UserMapper.xml]
+### The error may involve com.example.blog1.mapper.UserMapper.insert-Inline
+### The error occurred while setting parameters
+### SQL: insert into user (user_name, password, photo, github_url, role, delete_flag, create_time)         values (?, ?, ?, ?, ?, ?, ?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+; Column 'photo' cannot be null
+	at org.springframework.jdbc.support.SQLExceptionSubclassTranslator.doTranslate(SQLExceptionSubclassTranslator.java:106) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:116) ~[spring-jdbc-6.2.14.jar:6.2.14]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at jdk.proxy2/jdk.proxy2.$Proxy62.insert(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:224) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy2/jdk.proxy2.$Proxy64.insert(Unknown Source) ~[na:na]
+	at com.example.blog1.service.UserService.insert(UserService.java:28) ~[classes/:na]
+	at com.example.blog1.init.DataInitializer.run(DataInitializer.java:34) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.14.jar:6.2.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.12.jar:3.4.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.12.jar:3.4.12]
+	at com.example.blog1.Blog1Application.main(Blog1Application.java:10) ~[classes/:na]
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Column 'photo' cannot be null
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383) ~[mysql-connector-j-9.5.0.jar:9.5.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-5.1.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-5.1.0.jar:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58) ~[mybatis-3.5.19.jar:3.5.19]
+	at jdk.proxy3/jdk.proxy3.$Proxy72.execute(Unknown Source) ~[na:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197) ~[mybatis-3.5.19.jar:3.5.19]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184) ~[mybatis-3.5.19.jar:3.5.19]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333) ~[mybatis-spring-3.0.5.jar:3.0.5]
+	... 28 common frames omitted
+
+2025-12-14T16:44:15.901+08:00  INFO 9880 --- [blog1] [main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-14T16:44:16.158+08:00  INFO 9880 --- [blog1] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-14T16:44:16.160+08:00  INFO 9880 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T16:44:16.187+08:00  INFO 9880 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T16:46:32.641+08:00  INFO 22828 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application using Java 17.0.8 with PID 22828 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\classes started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T16:46:32.643+08:00  INFO 22828 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T16:46:33.308+08:00  INFO 22828 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T16:46:33.312+08:00  INFO 22828 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T16:46:33.312+08:00  INFO 22828 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T16:46:33.356+08:00  INFO 22828 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T16:46:33.357+08:00  INFO 22828 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 687 ms
+2025-12-14T16:46:33.785+08:00  INFO 22828 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T16:46:33.785+08:00  INFO 22828 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 1.455 seconds (process running for 1.645)
+2025-12-14T16:46:47.041+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T16:46:47.042+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T16:46:47.042+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-14T16:46:47.116+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T16:46:47.354+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3accf835
+2025-12-14T16:46:47.354+08:00  INFO 22828 --- [blog1] [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T16:46:47.567+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:47.567+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:56.882+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:56.883+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:57.916+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:57.916+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:59.316+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-3] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:46:59.316+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-3] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-3][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:00.208+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:00.208+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:01.791+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-10] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:01.791+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-10] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:09.647+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:09.647+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:13.753+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:13.754+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:25.430+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:25.430+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:27.233+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:47:27.233+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:05.778+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:05.778+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:08.519+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-5] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:08.519+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-5] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-5][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:15.556+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-6] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:15.557+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-6] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-6][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:18.209+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-8] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:18.209+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-8] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-8][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:20.359+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-9] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:20.360+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-9] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-9][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:23.288+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:23.288+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-7] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-7][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:26.401+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-10] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:26.402+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-10] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-10][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:29.069+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T16:53:29.069+08:00  WARN 22828 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T19:36:42.823+08:00  INFO 26204 --- [blog1] [main] c.example.blog1.Blog1ApplicationTests    : Starting Blog1ApplicationTests using Java 17.0.8 with PID 26204 (started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T19:36:42.823+08:00  INFO 26204 --- [blog1] [main] c.example.blog1.Blog1ApplicationTests    : The following 1 profile is active: "dev"
+2025-12-14T19:36:44.313+08:00  INFO 26204 --- [blog1] [main] c.example.blog1.Blog1ApplicationTests    : Started Blog1ApplicationTests in 1.772 seconds (process running for 2.575)
+2025-12-14T19:36:45.096+08:00  INFO 26204 --- [blog1] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.blog1.mapper.BlogMapperTest]: BlogMapperTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-14T19:36:45.107+08:00  INFO 26204 --- [blog1] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.blog1.Blog1Application for test class com.example.blog1.mapper.BlogMapperTest
+2025-12-14T19:36:45.140+08:00  INFO 26204 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-14T19:36:45.404+08:00  INFO 26204 --- [blog1] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@20fa5277
+2025-12-14T19:36:45.409+08:00  INFO 26204 --- [blog1] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-14T19:36:45.576+08:00  INFO 26204 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-14T19:36:45.620+08:00  INFO 26204 --- [blog1] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-14T19:40:31.425+08:00  INFO 25640 --- [blog1] [main] com.example.blog1.Blog1Application       : Starting Blog1Application v0.0.1-SNAPSHOT using Java 17.0.8 with PID 25640 (C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1\target\blog1-0.0.1-SNAPSHOT.jar started by ÌÆ×ÓÓ÷ in C:\Users\ÌÆ×ÓÓ÷\IdeaProjects\blog1)
+2025-12-14T19:40:31.427+08:00  INFO 25640 --- [blog1] [main] com.example.blog1.Blog1Application       : The following 1 profile is active: "dev"
+2025-12-14T19:40:32.583+08:00  INFO 25640 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-14T19:40:32.597+08:00  INFO 25640 --- [blog1] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-14T19:40:32.598+08:00  INFO 25640 --- [blog1] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-14T19:40:32.634+08:00  INFO 25640 --- [blog1] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-14T19:40:32.634+08:00  INFO 25640 --- [blog1] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1163 ms
+2025-12-14T19:40:33.325+08:00  INFO 25640 --- [blog1] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-14T19:40:33.342+08:00  INFO 25640 --- [blog1] [main] com.example.blog1.Blog1Application       : Started Blog1Application in 2.454 seconds (process running for 2.822)
+2025-12-14T19:40:36.618+08:00  INFO 25640 --- [blog1] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-14T19:40:36.619+08:00  INFO 25640 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-14T19:40:36.620+08:00  INFO 25640 --- [blog1] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-14T19:40:36.967+08:00  WARN 25640 --- [blog1] [http-nio-8080-exec-2] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T19:40:36.969+08:00  WARN 25640 --- [blog1] [http-nio-8080-exec-2] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-2][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-12-14T19:40:37.104+08:00  WARN 25640 --- [blog1] [http-nio-8080-exec-4] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated attribute {th:include,data-th-include} found in template base, line 142, col 27. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-12-14T19:40:37.105+08:00  WARN 25640 --- [blog1] [http-nio-8080-exec-4] actStandardFragmentInsertionTagProcessor : [THYMELEAF][http-nio-8080-exec-4][base] Deprecated unwrapped fragment expression "this :: content" found in template base, line 142, col 27. Please use the complete syntax of fragment expressions instead ("~{this :: content}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.

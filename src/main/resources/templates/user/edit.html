@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{base :: html(title = '编辑用户')}">
+<body>
+    <section th:fragment="content">
+        <h1 class="mb-4">编辑用户</h1>
+        <form th:action="@{/user/{id}(id=${user.id})}" method="post">
+            <input type="hidden" name="_method" value="put">
+            <div class="mb-3">
+                <label for="userName" class="form-label">用户名</label>
+                <input type="text" class="form-control" id="userName" name="userName" th:value="${user.userName}" required>
+            </div>
+            <div class="mb-3">
+                <label for="passWord" class="form-label">密码</label>
+                <input type="password" class="form-control" id="passWord" name="passWord">
+                <small class="text-muted">留空则不修改密码</small>
+            </div>
+            <div class="mb-3">
+                <label for="photo" class="form-label">头像URL</label>
+                <input type="text" class="form-control" id="photo" name="photo" th:value="${user.photo}">
+            </div>
+            <div class="mb-3">
+                <label for="githubUrl" class="form-label">GitHub URL</label>
+                <input type="url" class="form-control" id="githubUrl" name="githubUrl" th:value="${user.githubUrl}">
+            </div>
+            <div class="mb-3">
+                <label for="role" class="form-label">用户角色</label>
+                <select class="form-control" id="role" name="role" th:value="${user.role}">
+                    <option value="USER">普通用户</option>
+                    <option value="ADMIN">管理员</option>
+                </select>
+            </div>
+            <div class="d-flex">
+                <button type="submit" class="btn btn-primary">更新</button>
+                <a href="/user" class="btn btn-secondary ms-2">取消</a>
+            </div>
+        </form>
+    </section>
+</body>
+</html>

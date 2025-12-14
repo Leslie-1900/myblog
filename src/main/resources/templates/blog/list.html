@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{base :: html(title = '博客列表')}">
+<body>
+    <section th:fragment="content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="text-primary">博客列表</h1>
+            <a href="/blog/add" class="btn btn-primary">
+                <i class="bi bi-plus-circle me-2"></i>新增博客
+            </a>
+        </div>
+        <div th:if="${session.errorMessage}" class="alert alert-danger alert-dismissible fade show mb-4" role="alert">
+            <span th:text="${session.errorMessage}"></span>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <div class="list-group">
+                    <a th:each="blog : ${blogs}" th:href="@{/blog/{id}(id=${blog.id})}" class="list-group-item list-group-item-action p-4">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 th:text="${blog.title}" class="mb-1 text-primary">博客标题</h5>
+                            <small class="text-muted">
+                                <span th:text="${#dates.format(blog.createTime, 'yyyy-MM-dd HH:mm')}">发布时间</span>
+                            </small>
+                        </div>
+                        <p th:text="${#strings.abbreviate(blog.content, 180)}" class="mb-3 text-muted">博客内容摘要...</p>
+                        <div class="d-flex w-100 justify-content-between align-items-center">
+                            <span th:if="${blog.author}" class="badge bg-info text-white">
+                                <i class="bi bi-person me-1"></i>
+                                <span th:text="${blog.author}"></span>
+                            </span>
+                            <span class="text-sm text-muted">
+                                <i class="bi bi-chat-left-dots"></i>
+                                <span>阅读更多</span>
+                            </span>
+                        </div>
+                    </a>
+                    <div th:if="${#lists.isEmpty(blogs)}" class="text-center py-5">
+                        <p class="text-muted">暂无博客，点击右上角添加第一篇博客吧！</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

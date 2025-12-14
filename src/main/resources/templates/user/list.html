@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{base :: html(title = '用户列表')}">
+<body>
+    <section th:fragment="content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="text-primary">用户列表</h1>
+            <a href="/user/add" class="btn btn-primary">
+                <i class="bi bi-person-plus me-2"></i>新增用户
+            </a>
+        </div>
+        <div th:if="${error}" class="alert alert-danger alert-dismissible fade show mb-4" role="alert">
+            <i class="bi bi-exclamation-circle me-2"></i>
+            <span th:text="${error}"></span>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <div class="card shadow-sm">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="bg-primary text-white">
+                            <tr>
+                                <th class="py-3 px-4">ID</th>
+                                <th class="py-3 px-4">用户名</th>
+                                <th class="py-3 px-4">头像</th>
+                                <th class="py-3 px-4">GitHub</th>
+                                <th class="py-3 px-4">创建时间</th>
+                                <th class="py-3 px-4">操作</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr th:each="user : ${users}" class="align-middle hover:bg-gray-50">
+                                <td class="py-3 px-4" th:text="${user.id}"></td>
+                                <td class="py-3 px-4" th:text="${user.userName}"></td>
+                                <td class="py-3 px-4">
+                                    <div class="d-flex align-items-center">
+                                        <img th:if="${user.photo}" th:src="${user.photo}" alt="头像" width="60" height="60" class="rounded-circle border-2 border-primary">
+                                        <span th:unless="${user.photo}" class="text-muted">无头像</span>
+                                    </div>
+                                </td>
+                    <td>
+                        <a th:if="${user.githubUrl}" th:href="${user.githubUrl}" target="_blank" th:text="${user.githubUrl}"></a>
+                        <span th:unless="${user.githubUrl}">无</span>
+                    </td>
+                    <td th:text="${#dates.format(user.createTime, 'yyyy-MM-dd HH:mm')}"></td>
+                    <td>
+                        <a th:href="@{/user/{id}(id=${user.id})}" class="btn btn-sm btn-info me-1">查看</a>
+                        <a th:href="@{/user/edit/{id}(id=${user.id})}" class="btn btn-sm btn-primary me-1">编辑</a>
+                        <form th:action="@{/user/{id}(id=${user.id})}" method="post" style="display: inline;">
+                            <input type="hidden" name="_method" value="delete">
+                            <button type="submit" class="btn btn-sm btn-danger">删除</button>
+                        </form>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>

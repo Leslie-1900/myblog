@@ -1,0 +1,8 @@
+spring:
+  profiles:
+    active: dev
+logging:
+  file:
+    path: logs/
+  level:
+    root: info
